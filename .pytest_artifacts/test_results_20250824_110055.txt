@@ -1,0 +1,18 @@
+PASSED: tests/test_app.py::test_register_and_login
+PASSED: tests/test_profiles.py::test_register_and_login_smoke
+PASSED: tests/test_profiles.py::test_admin_create_profile_and_read
+PASSED: tests/test_profiles.py::test_non_admin_cannot_write
+PASSED: tests/test_profiles.py::test_friend_can_read_only_social
+PASSED: tests/test_profiles.py::test_hr_can_read_legal_and_social
+PASSED: tests/test_profiles.py::test_list_profiles_admin_and_friend
+PASSED: tests/test_profiles.py::test_forbidden_context_is_logged
+PASSED: tests/test_profiles.py::test_reset_profile_clear_selected
+PASSED: tests/test_profiles.py::test_reset_profile_clear_all
+PASSED: tests/test_profiles.py::test_audit_logs_admin_only
+PASSED: tests/test_unit_smoke.py::test_math_basics
+PASSED: tests/test_unit_smoke.py::test_string_ops
+PASSED: tests/test_unit_smoke.py::test_json_roundtrip
+PASSED: tests/test_unit_smoke.py::test_password_hash_unit
+
+TOTAL: 15  PASSED: 15  FAILED: 0  SKIPPED: 0
+Generated: 2025-08-24 11:00:55
